@@ -17,17 +17,17 @@ TaxCalculator.sln
 │   │   ├── Configurations/EntityConfigurations.cs
 │   │   └── Context/TaxDbContext.cs
 │   │
-│   ├── TaxCalculator.Service       ← Class library: business logic
+│   ├── TaxCalculator.Domain        ← Class library: business logic
 │   │   ├── Interfaces/             ← ITaxConfigurationService, ITaxCalculationService,
 │   │   │                              ITaxCalculator, future stubs
 │   │   ├── TaxCalculators/         ← FixedTaxCalculator, FlatRateTaxCalculator,
 │   │   │                              ProgressiveTaxCalculator, TaxCalculatorResolver
-│   │   ├── Implementations/        ← TaxConfigurationService, TaxCalculationService
-│   │   ├── Mapping/EntityMapper.cs
+│   │   ├── Services/               ← TaxConfigurationService, TaxCalculationService
+│   │   ├
 │   │   ├── Exceptions/TaxExceptions.cs
 │   │   └── ServiceCollectionExtensions.cs
 │   │
-│   └── TaxCalculator.API           ← Web API: controllers, validators, middleware
+│   └── TaxCalculator.API           ← Web API: controllers, validators, middleware, Mapping
 │       ├── Controllers/TaxController.cs
 │       ├── Validators/TaxValidators.cs    ← FluentValidation
 │       ├── Middleware/ExceptionHandlingMiddleware.cs
