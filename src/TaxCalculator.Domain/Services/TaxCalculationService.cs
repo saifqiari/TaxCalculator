@@ -1,9 +1,9 @@
 using Microsoft.EntityFrameworkCore;
 using TaxCalculator.Database.Context;
-using TaxCalculator.Service.Exceptions;
-using TaxCalculator.Service.Interfaces;
+using TaxCalculator.Domain.Exceptions;
+using TaxCalculator.Domain.Interfaces;
 
-namespace TaxCalculator.Service.Implementations;
+namespace TaxCalculator.Domain.Services;
 
 /// <summary>
 /// Orchestrates the full calculation pipeline:

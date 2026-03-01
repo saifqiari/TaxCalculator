@@ -1,6 +1,5 @@
-using TaxCalculator.Database.Entities;
 
-namespace TaxCalculator.Service.Interfaces;
+namespace TaxCalculator.Domain.Interfaces;
 
 /// <summary>
 /// Carries the full result of a tax calculation out of the service layer.

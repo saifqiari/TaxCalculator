@@ -1,21 +1,21 @@
 using Microsoft.EntityFrameworkCore;
 using TaxCalculator.Database.Context;
 using TaxCalculator.Database.Entities;
-using TaxCalculator.Service.Interfaces;
-using TaxCalculator.Service.TaxCalculators;
+using TaxCalculator.Domain.Interfaces;
+using TaxCalculator.Domain.TaxCalculators;
 
-namespace TaxCalculator.Service.Implementations;
+namespace TaxCalculator.Domain.Services;
 
 /// <summary>
-/// Owns DB reads/writes and calculation for Progressive tax items.
+/// Owns DB reads/writes and calculation for FlatRate tax items.
 /// Queries use CountryId (int FK) — no string country-code joins.
 /// </summary>
-public sealed class ProgressiveTaxService : IProgressiveTaxService
+public sealed class FlatRateTaxService : IFlatRateTaxService
 {
     private readonly TaxDbContext _db;
-    private readonly ProgressiveTaxCalculator _calculator;
+    private readonly FlatRateTaxCalculator _calculator;
 
-    public ProgressiveTaxService(TaxDbContext db, ProgressiveTaxCalculator calculator)
+    public FlatRateTaxService(TaxDbContext db, FlatRateTaxCalculator calculator)
     {
         _db = db;
         _calculator = calculator;
@@ -25,11 +25,11 @@ public sealed class ProgressiveTaxService : IProgressiveTaxService
         CountryTaxConfigurationEntity configuration,
         CancellationToken cancellationToken = default)
     {
-        var progressiveItems = configuration.TaxItems
-            .Where(t => t.Type.Equals("Progressive", StringComparison.OrdinalIgnoreCase))
+        var flatRateItems = configuration.TaxItems
+            .Where(t => t.Type.Equals("FlatRate", StringComparison.OrdinalIgnoreCase))
             .ToList();
 
-        _db.TaxItems.AddRange(progressiveItems);
+        _db.TaxItems.AddRange(flatRateItems);
         await _db.SaveChangesAsync(cancellationToken);
     }
 
@@ -40,9 +40,8 @@ public sealed class ProgressiveTaxService : IProgressiveTaxService
     {
         var items = await _db.TaxItems
             .AsNoTracking()
-            .Include(t => t.Brackets)
             .Where(t => t.CountryTaxConfiguration.CountryId == countryId
-                        && t.Type == "Progressive")
+                        && t.Type == "FlatRate")
             .ToListAsync(cancellationToken);
 
         var context = new TaxCalculationContext { GrossSalary = taxableBase, TaxableBase = taxableBase };

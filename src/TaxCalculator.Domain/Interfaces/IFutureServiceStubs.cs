@@ -1,4 +1,4 @@
-namespace TaxCalculator.Service.Interfaces;
+namespace TaxCalculator.Domain.Interfaces;
 
 /// <summary>
 /// TODO (future — Tax Credits):

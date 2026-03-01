@@ -1,8 +1,8 @@
 using TaxCalculator.Database.Entities;
-using TaxCalculator.Service.Exceptions;
-using TaxCalculator.Service.Interfaces;
+using TaxCalculator.Domain.Exceptions;
+using TaxCalculator.Domain.Interfaces;
 
-namespace TaxCalculator.Service.TaxCalculators;
+namespace TaxCalculator.Domain.TaxCalculators;
 
 /// <summary>
 /// Resolves the correct ITaxCalculator for a given TaxItemEntity.

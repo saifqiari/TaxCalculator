@@ -6,7 +6,7 @@ using TaxCalculator.API.Mapping;
 using TaxCalculator.API.Middleware;
 using TaxCalculator.Database.Context;
 using TaxCalculator.Models.Validators;
-using TaxCalculator.Service;
+using TaxCalculator.Domain;
 
 var builder = WebApplication.CreateBuilder(args);
 

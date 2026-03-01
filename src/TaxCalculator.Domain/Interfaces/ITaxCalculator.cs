@@ -1,6 +1,6 @@
 using TaxCalculator.Database.Entities;
 
-namespace TaxCalculator.Service.Interfaces;
+namespace TaxCalculator.Domain.Interfaces;
 
 /// <summary>
 /// SRP + OCP: each tax type owns its own calculation logic in isolation.

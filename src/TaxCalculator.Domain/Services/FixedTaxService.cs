@@ -1,10 +1,10 @@
 using Microsoft.EntityFrameworkCore;
 using TaxCalculator.Database.Context;
 using TaxCalculator.Database.Entities;
-using TaxCalculator.Service.Interfaces;
-using TaxCalculator.Service.TaxCalculators;
+using TaxCalculator.Domain.Interfaces;
+using TaxCalculator.Domain.TaxCalculators;
 
-namespace TaxCalculator.Service.Implementations;
+namespace TaxCalculator.Domain.Services;
 
 /// <summary>
 /// Owns DB reads/writes and calculation for Fixed tax items.
@@ -46,7 +46,7 @@ public sealed class FixedTaxService : IFixedTaxService
             .ToListAsync(cancellationToken);
 
         var context = new TaxCalculationContext { GrossSalary = grossSalary, TaxableBase = grossSalary };
-        var fixedTotal = fixedItems.Sum(item => item.Amount.Value);
+        var fixedTotal = fixedItems.Sum(item => _calculator.Calculate(item, context));
         var taxableBase = Math.Max(0m, grossSalary - fixedTotal);
 
         return (fixedItems, taxableBase);

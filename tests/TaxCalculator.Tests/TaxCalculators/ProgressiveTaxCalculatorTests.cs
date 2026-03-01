@@ -1,7 +1,7 @@
 using FluentAssertions;
 using TaxCalculator.Database.Entities;
-using TaxCalculator.Service.Interfaces;
-using TaxCalculator.Service.TaxCalculators;
+using TaxCalculator.Domain.Interfaces;
+using TaxCalculator.Domain.TaxCalculators;
 using Xunit;
 
 namespace TaxCalculator.Tests.TaxCalculators;

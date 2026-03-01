@@ -1,9 +1,9 @@
 using Microsoft.Extensions.DependencyInjection;
-using TaxCalculator.Service.Implementations;
-using TaxCalculator.Service.Interfaces;
-using TaxCalculator.Service.TaxCalculators;
+using TaxCalculator.Domain.Services;
+using TaxCalculator.Domain.Interfaces;
+using TaxCalculator.Domain.TaxCalculators;
 
-namespace TaxCalculator.Service;
+namespace TaxCalculator.Domain;
 
 public static class ServiceCollectionExtensions
 {

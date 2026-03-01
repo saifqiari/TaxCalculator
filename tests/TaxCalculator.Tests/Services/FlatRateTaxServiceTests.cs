@@ -1,8 +1,8 @@
 using FluentAssertions;
 using Microsoft.EntityFrameworkCore;
 using TaxCalculator.Database.Entities;
-using TaxCalculator.Service.Implementations;
-using TaxCalculator.Service.TaxCalculators;
+using TaxCalculator.Domain.Services;
+using TaxCalculator.Domain.TaxCalculators;
 using Xunit;
 
 namespace TaxCalculator.Tests.Services;

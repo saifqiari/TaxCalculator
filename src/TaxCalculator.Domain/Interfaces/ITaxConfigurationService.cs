@@ -1,6 +1,6 @@
 using TaxCalculator.Database.Entities;
 
-namespace TaxCalculator.Service.Interfaces;
+namespace TaxCalculator.Domain.Interfaces;
 
 /// <summary>
 /// Orchestrates persisting a complete country tax configuration.

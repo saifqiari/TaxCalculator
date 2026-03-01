@@ -1,7 +1,7 @@
 using TaxCalculator.Database.Entities;
-using TaxCalculator.Service.Interfaces;
+using TaxCalculator.Domain.Interfaces;
 
-namespace TaxCalculator.Service.TaxCalculators;
+namespace TaxCalculator.Domain.TaxCalculators;
 
 /// <summary>
 /// Calculates a flat percentage applied to the taxable base.

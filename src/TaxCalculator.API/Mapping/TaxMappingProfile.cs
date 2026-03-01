@@ -3,7 +3,7 @@ using TaxCalculator.Database.Entities;
 using TaxCalculator.Models.Enums;
 using TaxCalculator.Models.Requests;
 using TaxCalculator.Models.Responses;
-using TaxCalculator.Service.Interfaces;
+using TaxCalculator.Domain.Interfaces;
 
 namespace TaxCalculator.API.Mapping;
 

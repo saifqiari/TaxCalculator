@@ -1,9 +1,9 @@
 using Microsoft.EntityFrameworkCore;
 using TaxCalculator.Database.Context;
 using TaxCalculator.Database.Entities;
-using TaxCalculator.Service.Interfaces;
+using TaxCalculator.Domain.Interfaces;
 
-namespace TaxCalculator.Service.Implementations;
+namespace TaxCalculator.Domain.Services;
 
 /// <summary>
 /// Orchestrates upsert of a full country configuration:

@@ -1,4 +1,4 @@
-namespace TaxCalculator.Service.Interfaces;
+namespace TaxCalculator.Domain.Interfaces;
 
 /// <summary>
 /// Immutable context passed to each ITaxCalculator during calculation.

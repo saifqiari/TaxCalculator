@@ -3,7 +3,7 @@ using FluentAssertions;
 using TaxCalculator.API.Mapping;
 using TaxCalculator.Models.Enums;
 using TaxCalculator.Models.Requests;
-using TaxCalculator.Service.Interfaces;
+using TaxCalculator.Domain.Interfaces;
 using Xunit;
 
 namespace TaxCalculator.Tests.Validators;

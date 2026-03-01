@@ -1,6 +1,6 @@
 using TaxCalculator.Database.Entities;
 
-namespace TaxCalculator.Service.Interfaces;
+namespace TaxCalculator.Domain.Interfaces;
 
 /// <summary>
 /// Owns all DB interaction and calculation logic for Fixed tax items.

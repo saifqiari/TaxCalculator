@@ -3,7 +3,7 @@
     <TargetFramework>net8.0</TargetFramework>
     <Nullable>enable</Nullable>
     <ImplicitUsings>enable</ImplicitUsings>
-    <RootNamespace>TaxCalculator.Service</RootNamespace>
+    <RootNamespace>TaxCalculator.Domain</RootNamespace>
   </PropertyGroup>
   <ItemGroup>
     <ProjectReference Include="..\TaxCalculator.Database\TaxCalculator.Database.csproj" />

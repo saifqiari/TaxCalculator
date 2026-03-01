@@ -1,6 +1,6 @@
 using System.Net;
 using System.Text.Json;
-using TaxCalculator.Service.Exceptions;
+using TaxCalculator.Domain.Exceptions;
 
 namespace TaxCalculator.API.Middleware;
 

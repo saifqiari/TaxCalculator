@@ -1,4 +1,4 @@
-namespace TaxCalculator.Service.Exceptions;
+namespace TaxCalculator.Domain.Exceptions;
 
 public sealed class CountryConfigurationNotFoundException : Exception
 {

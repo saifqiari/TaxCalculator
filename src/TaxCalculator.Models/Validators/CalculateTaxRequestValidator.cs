@@ -16,7 +16,7 @@ public sealed class CalculateTaxRequestValidator : AbstractValidator<CalculateTa
             .WithMessage("CountryCode must contain only letters.");
 
         RuleFor(x => x.GrossSalary)
-            .GreaterThanOrEqualTo(0)
-            .WithMessage("GrossSalary must be non-negative.");
+            .GreaterThanOrEqualTo(10000) // TODO: Determine and configure the minimum annual salary threshold for taxation.
+            .WithMessage("Gross salary must be greater than or equal 10000 for taxation.");
     }
 }

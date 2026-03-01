@@ -1,6 +1,6 @@
 using TaxCalculator.Database.Entities;
 
-namespace TaxCalculator.Service.Interfaces;
+namespace TaxCalculator.Domain.Interfaces;
 
 /// <summary>
 /// Orchestrates the full tax calculation pipeline by coordinating the three

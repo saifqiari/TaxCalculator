@@ -21,7 +21,7 @@
   </ItemGroup>
   <ItemGroup>
     <ProjectReference Include="..\..\src\TaxCalculator.Models\TaxCalculator.Models.csproj" />
-    <ProjectReference Include="..\..\src\TaxCalculator.Service\TaxCalculator.Service.csproj" />
+    <ProjectReference Include="..\..\src\TaxCalculator.Domain\TaxCalculator.Domain.csproj" />
     <ProjectReference Include="..\..\src\TaxCalculator.Database\TaxCalculator.Database.csproj" />
     <ProjectReference Include="..\..\src\TaxCalculator.API\TaxCalculator.API.csproj" />
   </ItemGroup>
